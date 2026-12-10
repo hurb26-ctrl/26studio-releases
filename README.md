@@ -9,6 +9,7 @@
 | 도구 | 최신판 | 받기 |
 |---|---|---|
 | 인허가 현황판 (Windows) | v0.2 · 2026.11.29 | [Releases](../../releases) |
+| e6-pipeline 범용판 (Gemini·ChatGPT) | 2026.12 · 2026.12.10 | [Releases](../../releases/tag/e6-pipeline-universal-v2026.12) |
 | e6-pipeline 스킬 패키지 (Claude) | 2026.12 · 대기중 | 공개 준비 중 |
 
 ## 이용 기준
